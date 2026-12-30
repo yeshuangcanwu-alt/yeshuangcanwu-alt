@@ -1,32 +1,36 @@
-# 你好，我是 yeshuangcanwu-alt 👋
+![夜霜 · Yeshuang — Coursework and Notes](banner.png)
 
-我在学怎么用 Python 做数学实验。遇到看不懂的公式，我喜欢先换成一个小例子，跑几步，看看每一步到底改变了什么。
+你好，我是夜霜。这里放着我的课程作业、学习资料、正在尝试的工作和一些有趣的探索。
 
-I’m learning numerical optimization with Python, one small experiment at a time.
+*Hi, I’m Yeshuang. Here I share my coursework, study materials, work in progress, and things I explore for fun.*
 
-## 最优化方法 · Numerical optimization
+## 课程项目 · Coursework
+
+<details open>
+<summary><strong>最优化方法 · Numerical Optimization</strong></summary>
 
 ### [梯度下降与 Armijo 回溯](https://github.com/yeshuangcanwu-alt/optimization-harness)
 
-**走的步数少，计算量就一定小吗？**
+**多走几步，反而能少算几次吗？** 在一个二次函数算例中，加入梯度反馈后，算法比标准回溯多迭代了 4 次，却少算了 128 次目标函数。
 
-我把三种选步长的方法放在一起比较。在其中一个二次函数上，加入梯度反馈后，比标准回溯多走了 4 步，却少算了 128 次目标函数。
-
-*Gradient descent · Why fewer iterations can still mean more function evaluations.*
-
-[查看实验与轨迹图 →](https://github.com/yeshuangcanwu-alt/optimization-harness#readme)
+*Gradient descent and step size selection* · [查看迭代轨迹](https://github.com/yeshuangcanwu-alt/optimization-harness#readme)
 
 ### [用近端梯度法求解 Lasso](https://github.com/yeshuangcanwu-alt/Lasso-Proximal-Gradient)
 
-**只有 80 次带噪声的观测，能从 160 个变量里找出真正有用的 10 个吗？**
+**80 次带噪声的观测，能从 160 个变量里找出真正起作用的 10 个吗？** 在这次模拟实验中，算法找全了 10 个，也多选了 1 个。报告里还检验了解的最优性。
 
-在这次模拟实验里，算法找全了 10 个有效变量，也多选了 1 个。我还检查了求出的解离最优值有多近。
+*Sparse regression with ISTA* · [查看系数对比图](https://github.com/yeshuangcanwu-alt/Lasso-Proximal-Gradient#readme)
 
-*Lasso regression · Finding relevant variables and checking optimality with ISTA.*
+这两份作业都使用了 AI 辅助，具体分工见各项目的 README。
 
-[查看实验与系数图 →](https://github.com/yeshuangcanwu-alt/Lasso-Proximal-Gradient#readme)
+</details>
+
+## 课上用过的语言 · Languages
+
+- **Python** · 计算机导论、人工智能导论和最优化方法
+- **C / C++** · 程序设计
+- **Java / Kotlin** · 在移动应用开发课上初步接触
 
 ---
 
-这两份课程作业都使用了 AI 辅助，具体说明见各项目的 README。  
-Both coursework projects include notes on how AI was used.
+🎵 喜欢打游戏，独游和剧情向为主（近期沉迷apex中……）。喜欢听音乐，多听动漫和游戏ost以及同音日音。日常番爱好者。喜欢大多数乐器尤其是钢琴，会一点点钢琴并希望学习更多~
